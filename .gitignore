@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+/runs/
+/models/
+*.npz
+*.zip
+/docs/pc_snapshot/
+/docs/migration.sha256
+/sha256.txt
+/results.png
+/visualization/preview.png
